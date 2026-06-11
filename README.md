@@ -53,3 +53,6 @@ python main.py
 ## Resultado
 
 O modelo identifica transações suspeitas e gera um gráfico destacando os registros considerados anômalos.
+
+<img width="915" height="469" alt="image" src="https://github.com/user-attachments/assets/61cd1c67-b38e-4ddd-b754-7eb270e9cfa4" />
+
